@@ -20,7 +20,7 @@ By automating defect detection, this project reduces manual inspection effort an
 
 ## 📂 Folder Structure
 
-```text
+
 Visual_Anomaly_Detection/
 ├── app/                     # Streamlit dashboard for live anomaly detection
 │   └── streamlit_app.py     # Upload image, view reconstruction, anomaly score
@@ -46,8 +46,7 @@ Visual_Anomaly_Detection/
 ├── requirements.txt          # Python dependencies
 
 
-
-## 📥 Data & Model Download
+📥 Data & Model Download
 
 Due to GitHub’s file size limits, the full dataset and model weights are hosted externally.
 
